@@ -1,0 +1,19 @@
+[package]
+name = "a-parser"
+version = "2.0.0"
+edition = "2021"
+description = "Official A-Parser HTTP JSON API v2 client for Rust (all 56 methods across 11 domains)"
+license = "MIT"
+repository = "https://github.com/a-parser/api-rust"
+homepage = "https://a-parser.com/docs/en/api/overview"
+keywords = ["a-parser", "aparser", "api", "scraper", "seo"]
+categories = ["api-bindings", "web-programming::http-client"]
+
+[dependencies]
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "io-util", "time"] }
